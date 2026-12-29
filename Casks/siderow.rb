@@ -1,6 +1,6 @@
 cask "siderow" do
-  version "1.0.0"
-  sha256 "991d509c861d10cc9fb54539e7f563ed1040197f618fda54cbdae9c9af8eeb19"
+  version "1.1.0"
+  sha256 "2f4129a6fcddb85bcf738e1c415f0189ec95308b353c56ca0e120bdab8b9961c"
 
   url "https://github.com/efella/SideRow/releases/download/v#{version}/SideRow-#{version}-macos-arm64.dmg",
       verified: "github.com/efella/SideRow/"
